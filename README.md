@@ -70,6 +70,3 @@ app/src/main/AndroidManifest.xml                         # Permissions + app con
 - Pump command seems ignored while wet:
   - Check firmware logic for manual override mode in Arduino code.
 
-## License
-
-Add your preferred license here (MIT, Apache-2.0, etc.).
