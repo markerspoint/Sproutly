@@ -1,0 +1,14 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.Moisture" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/panel</item>
+        <item name="colorPrimaryVariant">@color/screen_bg_bottom</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/accent_moist</item>
+        <item name="colorSecondaryVariant">@color/accent_wet</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/screen_bg_bottom</item>
+        <item name="android:statusBarColor">@color/screen_bg_top</item>
+    </style>
+</resources>

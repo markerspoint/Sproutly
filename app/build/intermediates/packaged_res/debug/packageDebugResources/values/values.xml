@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent_dry">#C67A1F</color>
+    <color name="accent_moist">#2A7A4F</color>
+    <color name="accent_warn">#D39D43</color>
+    <color name="accent_wet">#2E84CF</color>
+    <color name="action_border">#E8EBF2</color>
+    <color name="action_surface">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="blue_surface">#EAF3FD</color>
+    <color name="bluetooth_blue">#4C8FE5</color>
+    <color name="card_bg">#FFFFFFFF</color>
+    <color name="card_border">#E6E9F0</color>
+    <color name="chip_green_bg">#EAF8EF</color>
+    <color name="chip_green_border">#BDE5CA</color>
+    <color name="divider">#E4E8EF</color>
+    <color name="input_surface">#F6F8FC</color>
+    <color name="log_bg">#1A2232</color>
+    <color name="log_text">#D7E0EE</color>
+    <color name="orange_surface">#F9F0E6</color>
+    <color name="panel">#FFFFFFFF</color>
+    <color name="panel_soft">#F4F6FA</color>
+    <color name="panel_stroke">#E6E9F0</color>
+    <color name="pump_off_end">#EE3E4C</color>
+    <color name="pump_off_start">#F5656A</color>
+    <color name="pump_on_end">#2E8B58</color>
+    <color name="pump_on_start">#5DBE78</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="screen_bg_bottom">#ECEFF5</color>
+    <color name="screen_bg_mid">#F2F4F8</color>
+    <color name="screen_bg_top">#F8F9FC</color>
+    <color name="section_green">#1F7A4E</color>
+    <color name="status_connected">#1E8B4D</color>
+    <color name="status_disconnected">#B04B55</color>
+    <color name="status_waiting">#707A8C</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="text_muted">#8A90A0</color>
+    <color name="text_primary">#10242E</color>
+    <color name="text_secondary">#5D6373</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_info_message">Sproutly monitors soil moisture and controls the pump through HC-05 or HC-06 Bluetooth.\n\nDeveloper: Mark Ian D. Dela Cruz\n\nSupporting members:\nDessa Rose Hulguin\nDanica Solina\nRocelyn Lacpao\nShyra Williams Cañete\nCharlyn Mie Muares</string>
+    <string name="app_info_title">App Info</string>
+    <string name="app_name">Sproutly</string>
+    <string name="app_subtitle">HC-05/HC-06 plant care dashboard</string>
+    <string name="developer_name">Mark Ian D. Dela Cruz</string>
+    <style name="Theme.Moisture" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/panel</item>
+        <item name="colorPrimaryVariant">@color/screen_bg_bottom</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/accent_moist</item>
+        <item name="colorSecondaryVariant">@color/accent_wet</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/screen_bg_bottom</item>
+        <item name="android:statusBarColor">@color/screen_bg_top</item>
+    </style>
+</resources>

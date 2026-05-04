@@ -1,0 +1,178 @@
+[
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_ic_chevron_right_green.xml.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\ic_chevron_right_green.xml"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_bg_metric_dryness.xml.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\bg_metric_dryness.xml"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_ic_hourglass_simple.xml.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\ic_hourglass_simple.xml"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_bg_logs_drawer.xml.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\bg_logs_drawer.xml"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_bg_logs_handle.xml.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\bg_logs_handle.xml"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_bg_card.xml.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\bg_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_ic_moisture.xml.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\ic_moisture.xml"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_bg_app_gradient.xml.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\bg_app_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_bg_icon_circle_orange.xml.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\bg_icon_circle_orange.xml"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_bg_metric_moisture.xml.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\bg_metric_moisture.xml"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_bg_icon_circle_blue.xml.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\bg_icon_circle_blue.xml"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_bg_input_soft.xml.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\bg_input_soft.xml"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_bg_logs.xml.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\bg_logs.xml"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_bg_choice_dry.xml.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\bg_choice_dry.xml"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_ic_drop_simple.xml.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\ic_drop_simple.xml"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_bg_action_button.xml.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\bg_action_button.xml"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_ic_pump_on.xml.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\ic_pump_on.xml"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_ic_pump_off.xml.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\ic_pump_off.xml"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_bg_connect_button.xml.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\bg_connect_button.xml"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_ic_leaf_simple.xml.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\ic_leaf_simple.xml"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_bg_hero_panel.xml.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\bg_hero_panel.xml"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_applogo.png.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\applogo.png"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_bg_status_chip.xml.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\bg_status_chip.xml"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_ic_pump_off_badge.xml.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\ic_pump_off_badge.xml"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_bg_choice_wet.xml.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\bg_choice_wet.xml"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_ic_settings_simple.xml.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\ic_settings_simple.xml"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_bg_button_connect.xml.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\bg_button_connect.xml"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_normal.png.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\normal.png"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_bg_button_off.xml.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\bg_button_off.xml"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_ic_pump_on_badge.xml.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\ic_pump_on_badge.xml"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_ic_sound_simple.xml.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\ic_sound_simple.xml"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_bg_icon_moisture.xml.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\bg_icon_moisture.xml"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_bg_score_ring.xml.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\bg_score_ring.xml"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_bg_input_field.xml.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\bg_input_field.xml"
+    },
+    {
+        "merged": "com.example.moisture.app-debug-28:/layout_activity_main.xml.flat",
+        "source": "com.example.moisture.app-main-30:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_ic_chevron_right_red.xml.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\ic_chevron_right_red.xml"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_wet.png.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\wet.png"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_bg_panel.xml.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\bg_panel.xml"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_bg_button_on.xml.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\bg_button_on.xml"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_bg_icon_dryness.xml.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\bg_icon_dryness.xml"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_ic_bluetooth_simple.xml.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\ic_bluetooth_simple.xml"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_ic_dryness.xml.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\ic_dryness.xml"
+    },
+    {
+        "merged": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-debug-28:\\drawable_dry.png.flat",
+        "source": "C:\\Users\\Nai\\.gradle\\daemon\\8.13\\com.example.moisture.app-main-30:\\drawable\\dry.png"
+    }
+]

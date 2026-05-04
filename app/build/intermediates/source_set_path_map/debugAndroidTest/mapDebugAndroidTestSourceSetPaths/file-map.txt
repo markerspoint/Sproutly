@@ -1,0 +1,7 @@
+com.example.moisture.test.app-jetified-core-1.5.0-0 C:\Users\Nai\.gradle\caches\8.13\transforms\220b48195b0d1ac1d4b4a3162915a074\transformed\jetified-core-1.5.0\res
+com.example.moisture.test.app-jetified-annotation-experimental-1.3.0-1 C:\Users\Nai\.gradle\caches\8.13\transforms\ad7922484ba9fffb78c1ac3cfd4dd245\transformed\jetified-annotation-experimental-1.3.0\res
+com.example.moisture.test.app-androidTest-2 C:\Users\Nai\Documents\android dev\moisture\app\build\generated\res\resValues\androidTest\debug
+com.example.moisture.test.app-updated_navigation_xml-3 C:\Users\Nai\Documents\android dev\moisture\app\build\generated\updated_navigation_xml\debugAndroidTest
+com.example.moisture.test.app-mergeDebugAndroidTestResources-4 C:\Users\Nai\Documents\android dev\moisture\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.example.moisture.test.app-mergeDebugAndroidTestResources-5 C:\Users\Nai\Documents\android dev\moisture\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.example.moisture.test.app-debugAndroidTest-6 C:\Users\Nai\Documents\android dev\moisture\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
